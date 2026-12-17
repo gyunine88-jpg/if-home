@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 편지 보기 | IF 이프</title>
+<meta name="description" content="IF 앱에서 남긴 영상편지를 같은 계정으로 로그인해 홈페이지에서 볼 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css?v=12">
+<style>
+  .lform { display: grid; gap: .8rem; max-width: 420px; }
+  .lform label { font-weight: 700; }
+  .lform input { width: 100%; min-height: 56px; font: inherit; padding: 0 1rem; border: 2px solid var(--ink); border-radius: var(--radius); background: var(--paper); color: var(--ink); }
+  .lerr { color: var(--rose-deep); font-weight: 700; min-height: 1.4em; }
+  .lbar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: space-between; margin: 0 0 1.2rem; }
+  .lcards { display: grid; gap: 1rem; }
+  .lcard { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; }
+  .lcard h2 { margin: 0 0 .3rem; font-size: 1.3rem; }
+  .lcard video { width: 100%; max-height: 70vh; margin-top: .8rem; border-radius: var(--radius); background: #000; }
+  .lcard video::cue { font-size: 1.15em; line-height: 1.5; background: rgba(0,0,0,.62); color: #fff; }
+  .lq { margin: .6rem 0 0; font-weight: 700; min-height: 1.4em; }
+  .linkbtn { background: none; border: 0; color: var(--rose-deep); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; padding: .4rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top"><div class="wrap bar">
+  <a class="logo" href="index.html">IF 이프</a>
+  <nav aria-label="주요 메뉴">
+    <a href="index.html">홈</a>
+    <a href="letters.html" aria-current="page">내 편지</a>
+    <a href="pricing.html">요금</a>
+    <a href="support.html">고객센터</a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+  <h1>내 편지 보기</h1>
+
+  <section id="login" hidden>
+    <p class="soft">IF 앱에서 가입한 이메일과 비밀번호로 로그인하세요. 앱에서 저장한 편지를 여기서도 볼 수 있어요.</p>
+    <form class="lform" id="lf" novalidate>
+      <label for="em">이메일</label>
+      <input id="em" type="email" autocomplete="email" required>
+      <label for="pw">비밀번호</label>
+      <input id="pw" type="password" autocomplete="current-password" required>
+      <p class="lerr" id="lerr" role="alert"></p>
+      <button class="btn" type="submit" id="lbtn">로그인</button>
+    </form>
+    <p class="soft">아직 가입 전이신가요? 가입은 <a href="index.html#download">IF 앱</a>에서 해요.</p>
+  </section>
+
+  <section id="mine" hidden>
+    <div class="lbar">
+      <p class="soft" id="who" style="margin:0"></p>
+      <button class="linkbtn" type="button" id="out">로그아웃</button>
+    </div>
+    <p id="state" role="status" class="soft">편지를 불러오고 있어요…</p>
+    <div class="lcards" id="cards"></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p class="trial">(아직은 체험판입니다. 영상 하나에 약 2분 반까지 보관돼요.)</p>
+  <p>운영자 최광규</p>
+  <p>문의 <a href="mailto:gyunine88@gmail.com">gyunine88@gmail.com</a></p>
+  <p><a href="privacy.html">개인정보처리방침</a></p>
+</div></footer>
+<script src="letters.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고객센터 | IF 이프</title>
+<meta name="description" content="IF 이프 앱을 쓰다 궁금한 점을 찾아보세요.">
+<link rel="stylesheet" href="style.css?v=12">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top"><div class="wrap bar">
+  <a class="logo" href="index.html">IF 이프</a>
+  <nav aria-label="주요 메뉴">
+    <a href="index.html">홈</a>
+    <a href="letters.html">내 편지</a>
+    <a href="pricing.html">요금</a>
+    <a href="support.html" aria-current="page">고객센터</a>
+    <a href="privacy.html">개인정보처리방침</a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+  <h1>무엇을 도와드릴까요?</h1>
+
+  <form role="search" onsubmit="return false">
+    <label class="search" for="q">궁금한 말을 입력해 보세요</label>
+    <input type="search" id="q" name="q" autocomplete="off" placeholder="예: 저장, 마이크, 번호">
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+  </form>
+  <p id="none" class="card" hidden>찾는 답이 없어요. 아래 문의하기를 이용해 주세요.</p>
+
+  <div id="browse">
+    <section aria-labelledby="cat-t">
+      <h2 id="cat-t">분류로 찾기</h2>
+      <ul class="cats">
+        <li><a href="#start">시작하기</a></li>
+        <li><a href="#shoot">촬영</a></li>
+        <li><a href="#save">저장과 개인정보</a></li>
+        <li><a href="#trial">보관과 전달</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="pop-t">
+      <h2 id="pop-t">많이 찾는 질문</h2>
+      <ul class="pop">
+        <li><a href="#faq-3">편지는 어떻게 전해지나요?</a></li>
+        <li><a href="#faq-5">내 영상은 어디에 저장되나요?</a></li>
+        <li><a href="#faq-6">휴대폰을 바꾸거나 앱을 지우면요?</a></li>
+        <li><a href="#faq-10">말로 입력이 안 되거나 금방 멈춰요</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <section id="start" class="cat" aria-labelledby="start-t">
+    <h2 id="start-t">시작하기</h2>
+    <details class="faq" id="faq-1"><summary>IF는 어떤 앱인가요?</summary>
+      <p>소중한 사람에게 영상편지를 남기는 앱이에요. 질문이 하나씩 나오고, 질문을 보며 편하게 이야기하면 영상편지가 돼요. 무슨 말을 할지는 쓰는 분이 정해요.</p></details>
+    <details class="faq" id="faq-2"><summary>돈이 드나요? 회원가입이 필요한가요?</summary>
+      <p>IF는 가입한 뒤에 쓸 수 있어요. 지금 체험판은 이메일로 가입하고, 카카오·구글·페이스북 가입은 정식 출시 때 열려요. 편지를 쓰고 휴대폰에 저장하는 기능은 무료예요. 받는 분 한 분께 남긴 편지는 최대 5분까지 무료로 자동 백업돼요. 받는 분 여러 명, 모든 편지 백업, 해마다 편지 알림, 안부 확인은 연 구독으로 이용하실 수 있어요. 출시 예정 가격(출시 때 바뀔 수 있어요)은 기본 5GB 연 19,900원(한 달 약 1,660원), 넉넉 20GB 연 29,900원(한 달 약 2,490원)이에요. 1년에 한 번 결제해요. 지금은 체험판이라 자동 백업과 구독 기능은 아직 쓸 수 없어요.</p></details>
+    <details class="faq" id="faq-11"><summary>질문 읽어 주는 목소리가 영상에 들어가나요?</summary>
+      <p>들어가지 않아요. 질문을 읽는 동안에는 녹화가 잠깐 멈춰요. 읽어 주기는 촬영 화면의 '질문 읽어 주기' 버튼으로 켜고 끌 수 있어요.</p></details>
+    <details class="faq" id="faq-12"><summary>손 대지 않고 다음 질문으로 넘기려면 어떻게 하나요?</summary>
+      <p>말씀을 마치고 잠시 가만히 계시면 다음 질문으로 넘어가요. 손으로 "다음"을 눌러도 돼요. 설정에서 고개 끄덕여 넘기기도 켤 수 있어요. 마지막 질문에서는 '마치기'를 눌러 주세요.</p></details>
+    <details class="faq" id="faq-13"><summary>말하다 틀렸어요.</summary>
+      <p>괜찮아요. 촬영 중에 "이전"을 누르면 앞 질문으로 돌아가 다시 말할 수 있어요. 앞서 말한 부분은 앱에서 다시 볼 때 건너뛰지만, 갤러리에 저장한 영상에는 그대로 남아요. 모두 다시 찍으려면 "처음부터 다시"를 누르세요. 잠시 멈추려면 "잠깐 쉬기"를 누르세요.</p></details>
+    <details class="faq" id="faq-14"><summary>중간에 나갔어요.</summary>
+      <p>"쓰다 만 편지"에서 이어 쓸 수 있어요. 최대 10개까지 남아요.</p></details>
+  </section>
+
+  <section id="shoot" class="cat" aria-labelledby="shoot-t">
+    <h2 id="shoot-t">촬영</h2>
+    <details class="faq" id="faq-8"><summary>카메라와 마이크 허락 창이 안 눌려요.</summary>
+      <p>화면 위에 떠 있는 버튼이 있으면 허락 창이 눌리지 않을 수 있어요. 필터 앱이나 채팅 버블을 끄고 다시 해 보세요. 그래도 안 되면 설정 → 애플리케이션 → IF 이프 → 권한으로 가서 허락해 주세요.</p></details>
+    <details class="faq" id="faq-9"><summary>"말로 입력"을 쓰면 목소리가 어디로 가나요?</summary>
+      <p>휴대폰의 음성 인식 서비스(보통 구글)로 보내져 글자로 바뀔 수 있어요. 싫으시면 쓰지 않고 글자 칸에 직접 쓰시면 돼요. 다른 기능은 그대로 쓸 수 있어요.</p></details>
+    <details class="faq" id="faq-10"><summary>말로 입력이 안 되거나 금방 멈춰요.</summary>
+      <p>인터넷 연결과 구글 앱을 확인해 보세요. 말이 끊겨도 몇 초 기다려 주세요. 큰 글씨를 쓰거나 나이대를 60대 이상으로 고르시면 더 오래 기다려요. 멈췄으면 버튼을 다시 눌러 주세요.</p></details>
+  </section>
+
+  <section id="save" class="cat" aria-labelledby="save-t">
+    <h2 id="save-t">저장과 개인정보</h2>
+    <details class="faq" id="faq-4"><summary>영상편지가 법적인 유언장이 되나요?</summary>
+      <p>되지 않아요. 유언은 법에서 정한 방식과 요건을 따라야 해요. 유언이 필요하시면 전문가와 상의해 보세요.</p></details>
+    <details class="faq" id="faq-5"><summary>내 영상은 어디에 저장되나요?</summary>
+      <p>영상은 먼저 휴대폰에 저장돼요. 자동 백업을 쓰시면 IF 서버에도 함께 보관돼요. 자세한 내용은 개인정보처리방침에 적어 두었어요.</p></details>
+    <details class="faq" id="faq-6"><summary>휴대폰을 바꾸거나 앱을 지우면요?</summary>
+      <p>새 휴대폰에서 IF에 다시 들어오시면 자동 백업된 편지를 다시 받아 볼 수 있어요(받는 분 한 분 편지는 최대 5분까지 무료, 나머지는 구독). 구독이 끝나면 정해진 기간 동안 보관하고, 그동안 내려받으시도록 안내해 드려요. 백업을 쓰지 않으시면 앱을 지울 때 편지함의 영상도 지워져요. 그럴 때는 편지함에서 "영상 내려받기" 버튼을 눌러 두세요. 휴대폰 갤러리의 Movies/IF 폴더에 담겨서, 앱을 지워도 남아요.</p></details>
+    <details class="faq" id="faq-7"><summary>가족에게 영상을 보내려면 어떻게 하나요?</summary>
+      <p>편지함에서 편지를 열고 "영상 내려받기"를 누르면 휴대폰 갤러리의 Movies/IF 폴더에 저장돼요. 그 영상을 사진첩에서 메신저로 보내시면 돼요. 자막과 배경음악은 앱에서 볼 때만 나오고, 저장한 영상에는 들어가지 않아요. 파일이 크면 보내는 데 시간이 걸릴 수 있어요.</p></details>
+  </section>
+
+  <section id="trial" class="cat" aria-labelledby="trial-t">
+    <h2 id="trial-t">보관과 전달</h2>
+    <details class="faq" id="faq-3"><summary>편지는 어떻게 전해지나요?</summary>
+      <p>편지를 쓰실 때 받는 분을 정해 두세요. 그때가 오면 받는 분이 편지를 열어 볼 수 있게 IF가 도와드려요. IF가 스스로 사망을 판단해 편지를 보내지는 않아요.</p></details>
+    <details class="faq" id="faq-15"><summary>안부 확인에 답을 못 하면 편지가 보내지나요?</summary>
+      <p>아니요. 안부 확인에 답이 없어도 IF는 그것만으로 세상을 떠났다고 판단하지 않아요. 안부 확인은 위급 상황을 알리는 안전 서비스가 아니에요.</p></details>
+    <details class="faq" id="faq-16"><summary>체험판에서 찍은 영상도 옮겨지나요?</summary>
+      <p>옮겨진다고 약속드리지 못해요. 체험판에서 찍은 영상은 편지함에서 꼭 "영상 내려받기"를 눌러 갤러리에 보관해 주세요.</p></details>
+  </section>
+
+  <section id="ask" aria-labelledby="ask-t">
+    <h2 id="ask-t">원하는 답이 없나요?</h2>
+    <div class="ask">
+      <a class="btn" href="mailto:gyunine88@gmail.com?subject=IF%20%EC%9D%B4%ED%94%84%20%EB%AC%B8%EC%9D%98">메일로 문의하기 (메일 앱이 열려요)</a>
+      <span>문의 이메일 <a href="mailto:gyunine88@gmail.com">gyunine88@gmail.com</a></span>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p class="trial">(아직은 체험판입니다. 자동 백업, 받는 분 여러 분, 해마다 편지 알림, 안부 확인은 정식 출시 때 열려요.)</p>
+  <p>운영자 최광규</p>
+  <p>문의 <a href="mailto:gyunine88@gmail.com">gyunine88@gmail.com</a></p>
+  <p><a href="privacy.html">개인정보처리방침</a></p>
+</div></footer>
+<script src="support.js"></script>
+</body>
+</html>
