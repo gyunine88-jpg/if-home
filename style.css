@@ -325,3 +325,7 @@ footer .trial { color: #fff; margin-bottom: 1rem; }
   .hero-grid .phone { margin-bottom: 0; }
   .joincard { justify-self: start; }
 }
+
+/* 광고 영상 */
+.filmwrap { text-align: center; }
+.film { display: block; width: 100%; max-width: 20rem; aspect-ratio: 9 / 16; margin: 1.2rem auto .8rem; border-radius: 18px; background: #111; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
