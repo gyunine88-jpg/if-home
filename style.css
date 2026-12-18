@@ -326,6 +326,13 @@ footer .trial { color: #fff; margin-bottom: 1rem; }
   .joincard { justify-self: start; }
 }
 
-/* 광고 영상 */
-.filmwrap { text-align: center; }
-.film { display: block; width: 100%; max-width: 20rem; aspect-ratio: 9 / 16; margin: 1.2rem auto .8rem; border-radius: 18px; background: #111; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+/* 광고 영상: 가입 전 첫 화면에 (대표님 지시 12-18). 좁은 화면: 문구 → 영상 → 예시 화면 → 가입 / 넓은 화면: 왼쪽 영상, 오른쪽 문구·가입, 아래 예시 화면 */
+.herofilm { grid-area: film; margin: 0 auto; text-align: center; width: 100%; max-width: 20rem; }
+.filmt { font-weight: 700; color: var(--rose-deep); margin: 0 0 .6rem; }
+.film { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 18px; background: #111; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.herofilm figcaption { color: var(--soft); font-size: .9rem; margin-top: .6rem; }
+.hero-grid { grid-template-areas: "copy" "film" "phone" "card"; }
+@media (min-width: 900px) {
+  .hero-grid { grid-template-areas: "film copy" "film card" "phone phone"; }
+  .hero-grid .phone { margin: 2rem auto 7.5rem; }
+}
