@@ -6,7 +6,7 @@
 <title>IF 이프 | 마음을 남기는 영상편지</title>
 <meta name="claude:search" content="IF 이프 영상편지 앱의 소개 홈페이지 시안입니다. 질문을 보며 셀카로 녹화하는 앱 화면 예시, 만든 이유, 쓰는 방법, 자주 묻는 질문을 보여 줍니다. 따뜻한 분홍빛 랜딩 페이지입니다.">
 <meta name="description" content="고맙다, 미안하다, 사랑한다. 소중한 사람에게 남기는 내 얼굴과 목소리. IF가 보관하고 전할 수 있게 도와드려요.">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body class="home">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -31,14 +31,14 @@
         <p class="lead">질문을 보며 이야기하면 영상편지가 돼요.<br>IF가 편지를 보관하고, 소중한 분께 전할 수 있게 도와드려요.</p>
         <p class="herolink"><a href="#how">어떻게 쓰는지 보기 ›</a></p>
       </div>
-      <figure class="herofilm" id="film" aria-labelledby="film-t">
-        <p class="filmt" id="film-t">영상으로 보기: 오십 년 미룬 말</p>
-        <video class="film" controls playsinline preload="metadata" poster="video/ad-50years.jpg" aria-describedby="film-note">
-          <source src="video/ad-50years.mp4" type="video/mp4">
-          이 브라우저에서는 영상을 재생할 수 없어요.
-        </video>
-        <figcaption id="film-note">AI로 만든 예시 영상이에요. 실제 인물이 아니에요. (40초, 소리 있음)</figcaption>
-      </figure>
+      <div class="herofilm" id="film" role="group" aria-labelledby="film-t">
+        <p class="filmt" id="film-t">영상으로 보기</p>
+        <div class="filmrow">
+          <button type="button" class="filmbtn" data-film="ad-mom" aria-label="영상 보기: 엄마, 있어? (43초)"><span class="filmthumb"><img src="video/ad-mom.jpg" alt="" width="84" height="84"></span><span>엄마, 있어?</span></button>
+          <button type="button" class="filmbtn" data-film="ad-50years" aria-label="영상 보기: 오십 년 미룬 말 (40초)"><span class="filmthumb"><img src="video/ad-50years.jpg" alt="" width="84" height="84"></span><span>오십 년 미룬 말</span></button>
+        </div>
+        <p class="filmnote">AI로 만든 예시 영상이에요. 실제 인물이 아니에요.</p>
+      </div>
       <figure class="phone" id="demo">
         <div class="screen cam-demo" aria-hidden="true">
           <div class="camfeed"></div>
@@ -226,6 +226,25 @@
   <p>문의 <a href="mailto:gyunine88@gmail.com">gyunine88@gmail.com</a></p>
   <p><a href="privacy.html">개인정보처리방침</a></p>
 </div></footer>
+<dialog class="filmbox" aria-label="영상 크게 보기">
+  <button type="button" class="filmclose">✕ 닫기</button>
+  <video controls playsinline></video>
+</dialog>
+<script>
+(function () { // 작은 영상 아이콘을 누르면 화면 가득 재생
+  var box = document.querySelector('.filmbox'), v = box.querySelector('video');
+  document.querySelectorAll('.filmbtn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      v.poster = 'video/' + b.dataset.film + '.jpg';
+      v.src = 'video/' + b.dataset.film + '.mp4';
+      box.showModal();
+      v.play().catch(function () { /* 막히면 재생 버튼을 직접 누른다 */ });
+    });
+  });
+  box.addEventListener('click', function (e) { if (e.target !== v) { v.pause(); box.close(); } });
+  box.addEventListener('close', function () { if (box.open) return; v.pause(); v.removeAttribute('src'); v.load(); });
+})();
+</script>
 <script src="demo.js?v=6"></script>
 </body>
 </html>
